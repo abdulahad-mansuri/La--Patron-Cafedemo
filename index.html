@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La' Patron Café — European-Inspired Luxury Café &amp; Dining | South Bopal, Ahmedabad</title>
+  <meta name="description" content="Experience La' Patron Café in South Bopal, Ahmedabad — a European-inspired rooftop &amp; lounge café serving artisan coffee, wood-fired pizzas, gourmet pastas, botanical mocktails, and fine desserts." />
+  <meta name="theme-color" content="#340811" />
+
+  <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- =====================================================================
+       Header & Navigation
+       ===================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="La' Patron Café Home">
+        <span class="brand-monogram" aria-hidden="true">LP</span>
+        <span class="brand-text">
+          <span class="brand-name">La' Patron Café</span>
+          <span class="brand-sub">South Bopal · Ahmedabad</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">Experience</a>
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#visit" class="nav-link">Visit</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://wa.me/919727522333?text=Hello%20La%27%20Patron%20Caf%C3%A9%2C%20I%20would%20like%20to%20inquire%20about%20a%20table." target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+          WhatsApp
+        </a>
+        <button type="button" class="btn btn-primary btn-sm" data-open-reserve>
+          Reserve a Table
+        </button>
+      </div>
+
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Slide Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-panel" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+      <nav aria-label="Mobile navigation links">
+        <ul class="mobile-nav-list">
+          <li><a href="#home" class="mobile-nav-link">Home <span aria-hidden="true">→</span></a></li>
+          <li><a href="#about" class="mobile-nav-link">Our Experience <span aria-hidden="true">→</span></a></li>
+          <li><a href="#menu" class="mobile-nav-link">Signature Menu <span aria-hidden="true">→</span></a></li>
+          <li><a href="#gallery" class="mobile-nav-link">Gallery <span aria-hidden="true">→</span></a></li>
+          <li><a href="#reserve" class="mobile-nav-link">Reservations <span aria-hidden="true">→</span></a></li>
+          <li><a href="#visit" class="mobile-nav-link">Location &amp; Hours <span aria-hidden="true">→</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="mobile-drawer-actions">
+        <button type="button" class="btn btn-primary btn-block" data-open-reserve>
+          Reserve a Table
+        </button>
+        <a href="https://wa.me/919727522333?text=Hello%20La%27%20Patron%20Caf%C3%A9%2C%20I%20would%20like%20to%20book%20a%20table." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-block">
+          WhatsApp Us
+        </a>
+        <div class="mobile-drawer-meta">
+          <strong style="color: var(--gold);">Daffodils Plaza, South Bopal</strong><br />
+          Mon: 2:00 PM – 11:00 PM<br />
+          Tue – Sun: 11:30 AM – 12:00 AM<br />
+          <a href="tel:+919727522333" style="color: var(--text-light);">+91 97275 22333</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- ===================================================================
+         Hero Section
+         =================================================================== -->
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="assets/images/hero-rooftop.jpg" alt="La' Patron Café luxury rooftop terrace at golden dusk with burgundy velvet seating and warm candlelit marble tables" class="hero-bg-img" width="1600" height="900" fetchpriority="high" />
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <p class="eyebrow">South Bopal, Ahmedabad</p>
+          <h1 class="heading-xl">
+            European Elegance,<br />
+            Crafted for the <em>Evening.</em>
+          </h1>
+          <p class="hero-subtitle">
+            An intimate rooftop terrace and burgundy lounge perched above Daffodils Plaza. Indulge in artisan coffees, wood-fired Italian classics, botanical mocktails, and unhurried conversation beneath warm candlelight.
+          </p>
+
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary" data-open-reserve>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+              Reserve a Table
+            </button>
+
+            <a href="https://wa.me/919727522333?text=Hello%20La%27%20Patron%20Caf%C3%A9%2C%20I%20would%20like%20to%20reserve%20a%20table." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+              </svg>
+              WhatsApp Us
+            </a>
+
+            <a href="#menu" class="btn btn-outline">
+              Explore Menu
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-meta-strip">
+          <div class="hero-meta-item">
+            <span class="hero-meta-label">Location</span>
+            <span class="hero-meta-value">501, Daffodils Plaza, Gala Gymkhana Rd</span>
+          </div>
+          <div class="hero-meta-item">
+            <span class="hero-meta-label">Opening Hours</span>
+            <span class="hero-meta-value">Mon 2–11 PM · Tue–Sun 11:30 AM – Midnight</span>
+          </div>
+          <div class="hero-meta-item">
+            <span class="hero-meta-label">Reservations</span>
+            <span class="hero-meta-value"><a href="tel:+919727522333">+91 97275 22333</a></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Editorial Marquee Highlight Strip
+         =================================================================== -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-item">Artisan Specialty Coffee</span><span class="marquee-dot"></span>
+        <span class="marquee-item">Rooftop Candlelit Dining</span><span class="marquee-dot"></span>
+        <span class="marquee-item">Wood-Fired Neapolitan Pizzas</span><span class="marquee-dot"></span>
+        <span class="marquee-item">Creamy Truffle Pastas</span><span class="marquee-dot"></span>
+        <span class="marquee-item">Botanical Mocktails</span><span class="marquee-dot"></span>
+        <span class="marquee-item">Classic Italian Desserts</span><span class="marquee-dot"></span>
+      </div>
+      <div class="marquee-track">
+        <span class="marquee-item">Artisan Specialty Coffee</span><span class="marquee-dot"></span>
+        <span class="marquee-item">Rooftop Candlelit Dining</span><span class="marquee-dot"></span>
+        <span class="marquee-item">Wood-Fired Neapolitan Pizzas</span><span class="marquee-dot"></span>
+        <span class="marquee-item">Creamy Truffle Pastas</span><span class="marquee-dot"></span>
+        <span class="marquee-item">Botanical Mocktails</span><span class="marquee-dot"></span>
+        <span class="marquee-item">Classic Italian Desserts</span><span class="marquee-dot"></span>
+      </div>
+    </div>
+
+    <!-- ===================================================================
+         About / The Café Experience (Warm Cream Editorial Section)
+         =================================================================== -->
+    <section class="section section-cream" id="about">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <div class="about-photo-frame">
+            <img src="assets/images/about-interior.jpg" alt="Inside La' Patron Café featuring deep burgundy paneled walls, matte black espresso bar, and warm brass pendant lights" width="900" height="1125" loading="lazy" />
+          </div>
+          <div class="about-badge-card">
+            <div>
+              <p class="about-badge-title">Fifth-Floor Sanctuary</p>
+              <p class="about-badge-sub">Indoor burgundy lounge &amp; breezy rooftop seating in South Bopal</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-copy reveal">
+          <p class="eyebrow">The Café Experience</p>
+          <h2 class="heading-lg">Where timeless European charm meets <em>Ahmedabad nights.</em></h2>
+          <p class="lead">
+            Tucked atop Daffodils Plaza on Gala Gymkhana Road, La' Patron Café is designed for lingering afternoons and luminous evenings. Inspired by grand European corner cafés, every detail — from velvet seating and antique brass lamps to aromatic espresso pulls and slow-simmered sauces — invites you to slow down.
+          </p>
+
+          <div class="about-pillars">
+            <div class="pillar">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+                  <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+                  <line x1="6" y1="1" x2="6" y2="4"></line>
+                  <line x1="10" y1="1" x2="10" y2="4"></line>
+                  <line x1="14" y1="1" x2="14" y2="4"></line>
+                </svg>
+              </div>
+              <div>
+                <h3>Curated Espresso Bar</h3>
+                <p>Velvety cappuccinos, single-origin pours, and chilled botanical infusions.</p>
+              </div>
+            </div>
+
+            <div class="pillar">
+              <div class="pillar-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2l2.4 7.4h7.6l-6.2 4.5 2.4 7.4-6.2-4.5-6.2 4.5 2.4-7.4-6.2-4.5h7.6z"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Global Kitchen</h3>
+                <p>Italian, Continental, Mexican &amp; North Indian favourites crafted fresh to order.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-stats">
+            <div>
+              <p class="stat-value">501</p>
+              <p class="stat-label">Rooftop Level</p>
+            </div>
+            <div>
+              <p class="stat-value">₹1,800</p>
+              <p class="stat-label">Avg. for Two</p>
+            </div>
+            <div>
+              <p class="stat-value">12 AM</p>
+              <p class="stat-label">Late Evenings</p>
+            </div>
+          </div>
+
+          <div class="about-cta-row">
+            <a href="#menu" class="btn btn-primary">Explore the Menu</a>
+            <button type="button" class="btn btn-outline-dark" data-open-reserve>Book Your Table</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Signature Menu Section
+         =================================================================== -->
+    <section class="section section-dark" id="menu">
+      <div class="container">
+        <div class="section-header center reveal">
+          <p class="eyebrow">Signature Selection</p>
+          <h2 class="heading-lg">Crafted Plates &amp; <em>Velvet Pours</em></h2>
+          <p class="lead">
+            A curated glimpse into our European-inspired kitchen and specialty bar — from blistered wood-fired pizzas and truffle pastas to signature mocktails and desserts.
+          </p>
+        </div>
+
+        <!-- Category Filter Bar -->
+        <div class="menu-filter-bar reveal" role="tablist" aria-label="Menu categories">
+          <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-filter="all">All Signatures</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="coffee">Coffee &amp; Brews</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="mains">Pizzas &amp; Pastas</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="starters">Starters</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="drinks">Mocktails</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="desserts">Desserts</button>
+        </div>
+
+        <!-- Menu Cards Grid -->
+        <div class="menu-grid">
+          <!-- Card 1: Truffle Pasta -->
+          <article class="menu-card reveal" data-category="mains">
+            <div class="menu-card-media">
+              <img src="assets/images/menu-pasta.jpg" alt="Truffle Wild Mushroom Fettuccine topped with shaved parmesan and fresh basil" width="1000" height="750" loading="lazy" />
+              <span class="menu-tag">Chef's Signature</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-head">
+                <h3 class="menu-card-title">Truffle Mushroom Fettuccine</h3>
+                <span class="menu-card-price">₹545</span>
+              </div>
+              <p class="menu-card-desc">Silky handmade-style fettuccine folded in roasted garlic cream, wild porcini mushrooms, black truffle oil, and aged parmesan.</p>
+              <div class="menu-card-foot">
+                <span class="menu-diet"><span class="veg-dot" aria-hidden="true"></span> Veg</span>
+                <button type="button" class="menu-card-link" data-open-reserve data-dish="Truffle Mushroom Fettuccine">Reserve for this →</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: Neapolitan Pizza -->
+          <article class="menu-card reveal" data-category="mains">
+            <div class="menu-card-media">
+              <img src="assets/images/menu-pizza.jpg" alt="Wood-fired artisan Neapolitan Margherita pizza with charred crust and fresh basil" width="1000" height="750" loading="lazy" />
+              <span class="menu-tag">Wood-Fired</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-head">
+                <h3 class="menu-card-title">Margherita Classica</h3>
+                <span class="menu-card-price">₹495</span>
+              </div>
+              <p class="menu-card-desc">48-hour fermented airy crust blistered to perfection with San Marzano tomato sauce, fresh buffalo mozzarella, basil, and EVOO.</p>
+              <div class="menu-card-foot">
+                <span class="menu-diet"><span class="veg-dot" aria-hidden="true"></span> Veg</span>
+                <button type="button" class="menu-card-link" data-open-reserve data-dish="Margherita Classica Pizza">Reserve for this →</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: Artisan Cappuccino -->
+          <article class="menu-card reveal" data-category="coffee">
+            <div class="menu-card-media">
+              <img src="assets/images/menu-coffee.jpg" alt="Artisan specialty cappuccino with delicate latte art in a ceramic cup" width="1000" height="750" loading="lazy" />
+              <span class="menu-tag">House Roast</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-head">
+                <h3 class="menu-card-title">La' Patron Velvet Cappuccino</h3>
+                <span class="menu-card-price">₹265</span>
+              </div>
+              <p class="menu-card-desc">Double-shot dark-roasted Arabica crowned with silky micro-foamed milk, delicate rosetta art, and a whisper of cocoa.</p>
+              <div class="menu-card-foot">
+                <span class="menu-diet"><span class="veg-dot" aria-hidden="true"></span> Signature Brew</span>
+                <button type="button" class="menu-card-link" data-open-reserve data-dish="La' Patron Velvet Cappuccino">Reserve for this →</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4: Hibiscus Berry Mocktail -->
+          <article class="menu-card reveal" data-category="drinks">
+            <div class="menu-card-media">
+              <img src="assets/images/menu-mocktail.jpg" alt="Deep burgundy hibiscus berry botanical mocktail in a crystal coupe glass with rosemary" width="1000" height="750" loading="lazy" />
+              <span class="menu-tag">Bar Special</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-head">
+                <h3 class="menu-card-title">Crimson Hibiscus Royale</h3>
+                <span class="menu-card-price">₹345</span>
+              </div>
+              <p class="menu-card-desc">Steeped hibiscus petals muddled with wild forest berries, blood orange zest, sparkling botanical tonic, and torched rosemary.</p>
+              <div class="menu-card-foot">
+                <span class="menu-diet"><span class="veg-dot" aria-hidden="true"></span> Zero-Proof</span>
+                <button type="button" class="menu-card-link" data-open-reserve data-dish="Crimson Hibiscus Royale">Reserve for this →</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5: Bruschetta Starter -->
+          <article class="menu-card reveal" data-category="starters">
+            <div class="menu-card-media">
+              <img src="assets/images/menu-bruschetta.jpg" alt="Toasted sourdough bruschetta topped with heirloom tomatoes, basil, and balsamic glaze" width="1000" height="750" loading="lazy" />
+              <span class="menu-tag">Small Plate</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-head">
+                <h3 class="menu-card-title">Heirloom Burrata Bruschetta</h3>
+                <span class="menu-card-price">₹395</span>
+              </div>
+              <p class="menu-card-desc">Char-grilled rustic sourdough layered with slow-roasted cherry tomatoes, whipped cream cheese, aged balsamic reduction, and sweet basil.</p>
+              <div class="menu-card-foot">
+                <span class="menu-diet"><span class="veg-dot" aria-hidden="true"></span> Veg</span>
+                <button type="button" class="menu-card-link" data-open-reserve data-dish="Heirloom Burrata Bruschetta">Reserve for this →</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 6: Classic Tiramisu -->
+          <article class="menu-card reveal" data-category="desserts">
+            <div class="menu-card-media">
+              <img src="assets/images/menu-dessert.jpg" alt="Classic Italian tiramisu dusted with rich dark cocoa powder" width="1000" height="750" loading="lazy" />
+              <span class="menu-tag">Sweet Finale</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-head">
+                <h3 class="menu-card-title">Classic Espresso Tiramisu</h3>
+                <span class="menu-card-price">₹425</span>
+              </div>
+              <p class="menu-card-desc">Layers of espresso-drenched savoiardi and whipped mascarpone cream finished with a generous veil of Belgian dark cocoa.</p>
+              <div class="menu-card-foot">
+                <span class="menu-diet"><span class="veg-dot" aria-hidden="true"></span> Eggless Available</span>
+                <button type="button" class="menu-card-link" data-open-reserve data-dish="Classic Espresso Tiramisu">Reserve for this →</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="menu-bottom-cta reveal">
+          <p class="menu-bottom-note">Prices are indicative placeholders — ask on WhatsApp for our full seasonal Italian, Mexican, Continental &amp; North Indian dining menu.</p>
+          <a href="https://wa.me/919727522333?text=Hello%20La%27%20Patron%20Caf%C3%A9%2C%20please%20share%20your%20latest%20menu." target="_blank" rel="noopener noreferrer" class="btn btn-gold">
+            Request Full Menu on WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Atmosphere / Experience Highlights (Deep Burgundy Band)
+         =================================================================== -->
+    <section class="section section-burgundy">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Moments at La' Patron</p>
+          <h2 class="heading-lg">Designed for dates, celebrations &amp; <em>slow coffee.</em></h2>
+        </div>
+
+        <div class="experience-grid">
+          <div class="experience-card reveal">
+            <p class="experience-num">01</p>
+            <h3>Rooftop Evenings</h3>
+            <p>Breeze-kissed outdoor tables framed by wrought iron, lush greenery, and warm string lights above South Bopal.</p>
+          </div>
+          <div class="experience-card reveal">
+            <p class="experience-num">02</p>
+            <h3>Private Celebrations</h3>
+            <p>Curated table setups for birthdays, anniversaries, and intimate group dinners with dedicated hospitality.</p>
+          </div>
+          <div class="experience-card reveal">
+            <p class="experience-num">03</p>
+            <h3>Late-Night Lounge</h3>
+            <p>Open until midnight Tuesday through Sunday for post-dinner desserts, specialty brews, and unhurried conversation.</p>
+          </div>
+        </div>
+
+        <div class="experience-cta-band reveal">
+          <button type="button" class="btn btn-gold" data-open-reserve>Plan Your Evening</button>
+          <a href="tel:+919727522333" class="btn btn-outline">Call +91 97275 22333</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Curated Gallery Section (With Interactive Lightbox)
+         =================================================================== -->
+    <section class="section section-espresso" id="gallery">
+      <div class="container">
+        <div class="section-header center reveal">
+          <p class="eyebrow">Visual Story</p>
+          <h2 class="heading-lg">Inside <em>La' Patron Café</em></h2>
+          <p class="lead">Tap any photograph to view in full detail.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <button type="button" class="gallery-item featured reveal" data-caption="The Rooftop Terrace at Golden Dusk">
+            <img src="assets/images/hero-rooftop.jpg" alt="La' Patron Café rooftop terrace at dusk" width="1600" height="900" loading="lazy" />
+            <span class="gallery-caption">
+              <span class="gallery-caption-title">The Rooftop Terrace</span>
+              <span class="gallery-caption-sub">Golden Dusk Ambiance</span>
+            </span>
+          </button>
+
+          <button type="button" class="gallery-item reveal" data-caption="The Burgundy Espresso Bar">
+            <img src="assets/images/about-interior.jpg" alt="Burgundy indoor lounge and espresso bar" width="900" height="1125" loading="lazy" />
+            <span class="gallery-caption">
+              <span class="gallery-caption-title">The Espresso Bar</span>
+              <span class="gallery-caption-sub">Indoor Lounge</span>
+            </span>
+          </button>
+
+          <button type="button" class="gallery-item reveal" data-caption="Truffle Mushroom Fettuccine">
+            <img src="assets/images/menu-pasta.jpg" alt="Creamy truffle mushroom fettuccine" width="1000" height="750" loading="lazy" />
+            <span class="gallery-caption">
+              <span class="gallery-caption-title">Truffle Fettuccine</span>
+              <span class="gallery-caption-sub">Chef's Signature</span>
+            </span>
+          </button>
+
+          <button type="button" class="gallery-item reveal" data-caption="Crimson Hibiscus Royale Mocktail">
+            <img src="assets/images/menu-mocktail.jpg" alt="Deep burgundy hibiscus berry mocktail" width="1000" height="750" loading="lazy" />
+            <span class="gallery-caption">
+              <span class="gallery-caption-title">Crimson Hibiscus</span>
+              <span class="gallery-caption-sub">Botanical Bar</span>
+            </span>
+          </button>
+
+          <button type="button" class="gallery-item reveal" data-caption="Wood-Fired Neapolitan Pizza">
+            <img src="assets/images/menu-pizza.jpg" alt="Wood-fired Neapolitan Margherita pizza" width="1000" height="750" loading="lazy" />
+            <span class="gallery-caption">
+              <span class="gallery-caption-title">Margherita Classica</span>
+              <span class="gallery-caption-sub">Wood-Fired Oven</span>
+            </span>
+          </button>
+
+          <button type="button" class="gallery-item reveal" data-caption="Classic Espresso Tiramisu">
+            <img src="assets/images/menu-dessert.jpg" alt="Italian tiramisu dessert" width="1000" height="750" loading="lazy" />
+            <span class="gallery-caption">
+              <span class="gallery-caption-title">Espresso Tiramisu</span>
+              <span class="gallery-caption-sub">Fine Patisserie</span>
+            </span>
+          </button>
+
+          <button type="button" class="gallery-item reveal" data-caption="Heirloom Burrata Bruschetta">
+            <img src="assets/images/menu-bruschetta.jpg" alt="Toasted sourdough bruschetta" width="1000" height="750" loading="lazy" />
+            <span class="gallery-caption">
+              <span class="gallery-caption-title">Sourdough Bruschetta</span>
+              <span class="gallery-caption-sub">Small Plates</span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Table Reservation Section
+         =================================================================== -->
+    <section class="section section-cream" id="reserve">
+      <div class="container reserve-grid">
+        <div class="reveal">
+          <p class="eyebrow">Table Reservations</p>
+          <h2 class="heading-lg">Reserve your corner of <em>serenity.</em></h2>
+          <p class="lead">
+            Whether it is an intimate dinner for two on the rooftop or a celebration with friends inside our burgundy lounge, we'll prepare your table with care.
+          </p>
+
+          <div class="reserve-perks">
+            <div class="reserve-perk">
+              <span class="reserve-perk-dot" aria-hidden="true"></span>
+              <span>Choose between Rooftop Terrace, Burgundy Lounge, or Bistro Window seating</span>
+            </div>
+            <div class="reserve-perk">
+              <span class="reserve-perk-dot" aria-hidden="true"></span>
+              <span>Instant confirmation handoff directly via WhatsApp</span>
+            </div>
+            <div class="reserve-perk">
+              <span class="reserve-perk-dot" aria-hidden="true"></span>
+              <span>Custom table décor notes welcomed for birthdays &amp; anniversaries</span>
+            </div>
+          </div>
+
+          <div class="reserve-direct">
+            <strong style="font-family: var(--font-display); font-size: 1.4rem; color: var(--gold);">Prefer to speak directly?</strong>
+            <p>Our hosts are happy to assist with same-day seating or group bookings over phone or WhatsApp.</p>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.7rem;">
+              <a href="tel:+919727522333" class="btn btn-gold btn-sm">Call +91 97275 22333</a>
+              <a href="https://wa.me/919727522333?text=Hello%20La%27%20Patron%20Caf%C3%A9%2C%20I%20would%20like%20to%20book%20a%20table." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-sm">Chat on WhatsApp</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="reserve-card reveal">
+          <form class="reservation-form" novalidate>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="res-name">Full Name</label>
+                <input id="res-name" name="name" type="text" placeholder="Your name" required />
+              </div>
+              <div class="form-field">
+                <label for="res-phone">Phone Number</label>
+                <input id="res-phone" name="phone" type="tel" placeholder="+91 98XXX XXXXX" required />
+              </div>
+              <div class="form-field">
+                <label for="res-date">Date</label>
+                <input id="res-date" name="date" type="date" required />
+              </div>
+              <div class="form-field">
+                <label for="res-time">Preferred Time</label>
+                <select id="res-time" name="time" required>
+                  <option value="12:30 PM">12:30 PM</option>
+                  <option value="2:00 PM">2:00 PM</option>
+                  <option value="5:30 PM">5:30 PM</option>
+                  <option value="7:00 PM">7:00 PM</option>
+                  <option value="8:00 PM" selected>8:00 PM</option>
+                  <option value="9:00 PM">9:00 PM</option>
+                  <option value="10:00 PM">10:00 PM</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="res-guests">Guests</label>
+                <select id="res-guests" name="guests" required>
+                  <option value="2">2 Guests</option>
+                  <option value="3">3 Guests</option>
+                  <option value="4">4 Guests</option>
+                  <option value="6">6 Guests</option>
+                  <option value="8">8 Guests</option>
+                  <option value="10+">10+ Guests</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="res-seating">Seating Preference</label>
+                <select id="res-seating" name="seating">
+                  <option value="Rooftop Terrace">Rooftop Terrace</option>
+                  <option value="Indoor Burgundy Lounge">Indoor Burgundy Lounge</option>
+                  <option value="Window Bistro Table">Window Bistro Table</option>
+                </select>
+              </div>
+              <div class="form-field full">
+                <label for="res-notes">Special Requests (Optional)</label>
+                <textarea id="res-notes" name="notes" placeholder="Anniversary, birthday setup, dietary notes..."></textarea>
+              </div>
+            </div>
+
+            <div class="form-submit-row">
+              <button type="submit" class="btn btn-primary btn-block">Prepare Reservation</button>
+            </div>
+
+            <div class="form-feedback" role="status" aria-live="polite">
+              <h4>Reservation Request Ready</h4>
+              <p class="feedback-summary"></p>
+              <a href="https://wa.me/919727522333" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-block feedback-wa-link">
+                Confirm Instantly on WhatsApp
+              </a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Location, Opening Hours & Contact Section
+         =================================================================== -->
+    <section class="section section-dark" id="visit">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">Visit Us</p>
+          <h2 class="heading-lg">Find us in <em>South Bopal.</em></h2>
+        </div>
+
+        <div class="visit-grid">
+          <div class="visit-info-card reveal">
+            <div class="info-list">
+              <div class="info-item">
+                <div class="info-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <div>
+                  <p class="info-label">Address</p>
+                  <p class="info-value">
+                    Shop No. 501, Daffodils Plaza, Gala Gymkhana Road,<br />
+                    near Aryan Gloria Road, Chittavan, South Bopal,<br />
+                    Ahmedabad, Gujarat 380058
+                  </p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="info-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <p class="info-label">Opening Hours</p>
+                  <p class="info-value">
+                    Monday: 2:00 PM – 11:00 PM<br />
+                    Tuesday – Sunday: 11:30 AM – 12:00 Midnight
+                  </p>
+                  <p class="hours-note">Timings may vary on public holidays — call ahead to confirm.</p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="info-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <p class="info-label">Contact</p>
+                  <p class="info-value">
+                    <a href="tel:+919727522333">+91 97275 22333</a><br />
+                    <a href="https://wa.me/919727522333" target="_blank" rel="noopener noreferrer">WhatsApp Concierge</a>
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="visit-actions">
+              <a href="https://www.google.com/maps/search/?api=1&query=La%27+Patron+Cafe+Daffodils+Plaza+South+Bopal+Ahmedabad" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                Get Directions
+              </a>
+              <a href="https://wa.me/919727522333?text=Hello%20La%27%20Patron%20Caf%C3%A9%2C%20please%20share%20your%20location%20pin." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+                WhatsApp Location
+              </a>
+            </div>
+          </div>
+
+          <div class="map-frame reveal">
+            <iframe
+              title="Map showing La' Patron Café in South Bopal, Ahmedabad"
+              src="https://www.google.com/maps?q=Daffodils+Plaza+Gala+Gymkhana+Road+South+Bopal+Ahmedabad&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       Footer
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#home" class="brand">
+            <span class="brand-monogram" aria-hidden="true">LP</span>
+            <span class="brand-text">
+              <span class="brand-name">La' Patron Café</span>
+              <span class="brand-sub">South Bopal · Ahmedabad</span>
+            </span>
+          </a>
+          <p class="footer-brand-desc">
+            A European-inspired luxury café and rooftop lounge celebrating specialty coffee, wood-fired plates, botanical mocktails, and timeless hospitality.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">Our Experience</a></li>
+            <li><a href="#menu">Signature Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reserve">Reservations</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Hours</h3>
+          <ul class="footer-links">
+            <li>Mon: 2:00 PM – 11:00 PM</li>
+            <li>Tue – Sun: 11:30 AM – 12:00 AM</li>
+            <li>Dine-in · Rooftop · Takeaway</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Visit &amp; Book</h3>
+          <ul class="footer-links">
+            <li>501, Daffodils Plaza, Gala Gymkhana Rd, South Bopal, Ahmedabad</li>
+            <li><a href="tel:+919727522333">+91 97275 22333</a></li>
+            <li><a href="https://wa.me/919727522333" target="_blank" rel="noopener noreferrer">Reserve on WhatsApp →</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="footer-year">2026</span> La' Patron Café, South Bopal, Ahmedabad. All rights reserved.</p>
+        <p>Crafted with European elegance.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Quick Button -->
+  <a href="https://wa.me/919727522333?text=Hello%20La%27%20Patron%20Caf%C3%A9%2C%20I%20would%20like%20to%20reserve%20a%20table." target="_blank" rel="noopener noreferrer" class="floating-whatsapp" aria-label="Chat with La' Patron Café on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+    </svg>
+    <span class="floating-whatsapp-text">WhatsApp</span>
+  </a>
+
+  <!-- Gallery Lightbox Modal -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Image Gallery Lightbox">
+    <div class="lightbox-inner">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close lightbox">✕</button>
+      <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous image">‹</button>
+      <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next image">›</button>
+      <div class="lightbox-img-wrap">
+        <img id="lightbox-img" src="assets/images/hero-rooftop.jpg" alt="" />
+      </div>
+      <div class="lightbox-bar">
+        <p class="lightbox-caption" id="lightbox-caption"></p>
+        <p class="lightbox-counter" id="lightbox-counter"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick Reservation Modal -->
+  <div class="modal" id="reserve-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="reserve-modal-title">
+    <div class="modal-panel">
+      <button type="button" class="modal-close" id="reserve-modal-close" aria-label="Close reservation modal">✕</button>
+      <h2 class="modal-title" id="reserve-modal-title">Reserve a Table</h2>
+      <p class="modal-sub">La' Patron Café · Daffodils Plaza, South Bopal, Ahmedabad</p>
+
+      <form class="reservation-form" novalidate>
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="m-name">Full Name</label>
+            <input id="m-name" name="name" type="text" placeholder="Your name" required />
+          </div>
+          <div class="form-field">
+            <label for="m-phone">Phone Number</label>
+            <input id="m-phone" name="phone" type="tel" placeholder="+91 98XXX XXXXX" required />
+          </div>
+          <div class="form-field">
+            <label for="m-date">Date</label>
+            <input id="m-date" name="date" type="date" required />
+          </div>
+          <div class="form-field">
+            <label for="m-time">Time</label>
+            <select id="m-time" name="time" required>
+              <option value="12:30 PM">12:30 PM</option>
+              <option value="2:00 PM">2:00 PM</option>
+              <option value="5:30 PM">5:30 PM</option>
+              <option value="7:00 PM">7:00 PM</option>
+              <option value="8:00 PM" selected>8:00 PM</option>
+              <option value="9:00 PM">9:00 PM</option>
+              <option value="10:00 PM">10:00 PM</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="m-guests">Guests</label>
+            <select id="m-guests" name="guests" required>
+              <option value="2">2 Guests</option>
+              <option value="3">3 Guests</option>
+              <option value="4">4 Guests</option>
+              <option value="6">6 Guests</option>
+              <option value="8">8 Guests</option>
+              <option value="10+">10+ Guests</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="m-seating">Seating</label>
+            <select id="m-seating" name="seating">
+              <option value="Rooftop Terrace">Rooftop Terrace</option>
+              <option value="Indoor Burgundy Lounge">Indoor Burgundy Lounge</option>
+              <option value="Window Bistro Table">Window Bistro Table</option>
+            </select>
+          </div>
+          <div class="form-field full">
+            <label for="m-notes">Special Notes</label>
+            <textarea id="m-notes" name="notes" placeholder="Occasion, preferred dish, or seating request..."></textarea>
+          </div>
+        </div>
+
+        <div class="form-submit-row">
+          <button type="submit" class="btn btn-primary btn-block">Prepare Reservation</button>
+        </div>
+
+        <div class="form-feedback" role="status" aria-live="polite">
+          <h4>Reservation Request Ready</h4>
+          <p class="feedback-summary"></p>
+          <a href="https://wa.me/919727522333" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-block feedback-wa-link">
+            Confirm Instantly on WhatsApp
+          </a>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
